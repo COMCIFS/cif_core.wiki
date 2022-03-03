@@ -1,0 +1,73 @@
+# Getting started with Github and Git for development of CIF dictionaries
+
+The following is a convenient workflow. See [here](git-scm.com) for Git downloads and free book.
+
+## Web-based workflow
+
+Github makes it possible to do everything through the browser, but it becomes a bit tedious for
+large changes. See below for a workflow involving your local computer.
+
+### First-time setup
+
+1. In Github, fork the repository you want to work on to your own area (see "Fork" button at top right)
+
+### Routine workflow
+
+The following instructions assume you have the "<> Code" tab open in your own fork of the repository.
+
+2. Bring your local "main" branch (may be called "master" or "main") up-to-date: make sure the "master" or "main" branch is selected
+in the grey button above the code listing, then click "Fetch upstream"
+3. Create and checkout a new "topic" branch for the particular changes you want to make: click the "master" branch button and fill in
+the name of the new branch.
+5. Make and save all the changes you want using the Github editing interface
+6. Create a pull request. Github will normally provide a big banner at
+the top of the "Code" page of your Github fork suggesting this when you navigate back to the "<> Code" tab and select your custom branch. Explain what your changes do in the pull request comment box that is provided
+7. After this pull request is created, somebody will look at it,
+comment on it, and either merge it or wait for further
+comments/changes from you. Repeat step 5 (making sure your custom branch is selected). The pull request 
+will be automatically updated and all
+commenters notified every time you save something in step 5. 
+Each time a pull request is created/updated, any automatic checks are run on the pull request
+to check syntax and DDL dictionary conformance.
+8. The pull request is merged
+
+## Workflow using local computer
+
+Although a few extra steps are involved, the benefit is that your favourite editing tools and text
+tools are available, and you have more control over when you commit a chunk of changes.
+
+0. Install git tools on your own computer. See [here](git-scm.com) for downloads and free book.
+1. In Github, fork the repository you want to work on to your own area (see "Fork" button at top right)
+2. On your own computer, clone a copy from your repository (see the green "Code" button on the Github "<> code" tab for instructions)
+
+## Routine workflow
+
+3. On your computer, change to your local "main" branch (may be called "master" or "main") and make it up-to-date: `git checkout master; git pull` 
+4. On your computer, create and checkout a new "topic" branch for the particular changes you want to make: `git switch -c <branchname>`
+5. Make all the changes you want on your computer
+6. Record all changes to your local copy: `git commit -a`. Do this multiple times to accumulate changes in digestible chunks.
+7. Transfer the changes to your github copy: `git push origin <branchname>`
+8. On Github, create a pull request. Github will normally provide a big banner at
+the top of the "Code" page of your Github fork after you have done step 7 asking if you want to
+do this. Explain what your changes do in the pull request comment box that is provided
+9. After this pull request is created, somebody will look at it,
+comment on it, and either merge it or wait for further
+comments/changes from you. Repeat steps 4-9,
+skipping 8 as the pull request will be automatically updated and all
+commenters notified every time you do step 7. Each time a pull request is created/updated, any automatic checks are run on the pull request
+to check syntax and DDL dictionary conformance.
+10. The pull request is merged
+
+## Hygiene
+
+Beware of accidentally starting a new set of changes from an old topic branch or out-of-date local master branch. While it is easy to
+recover after doing this, it can be annoying, so don't skip step 3 above. You may also consider deleting the branch both in Github
+and locally using `git branch -d <branchname>` **after** the pull request has been merged. Fun fact: all of the changes contained in 
+the branch are still present in the git repository after deletion.
+
+## Working on several different projects at once
+
+If you don't want to wait for one pull request to be accepted before starting on another project:
+
+1. Create a separate topic branch based on current master: repeat steps 3 and 4 above
+2. (To be continued)
