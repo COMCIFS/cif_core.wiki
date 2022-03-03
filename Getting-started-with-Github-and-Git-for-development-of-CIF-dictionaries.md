@@ -61,13 +61,18 @@ to check syntax and DDL dictionary conformance.
 ## Hygiene
 
 Beware of accidentally starting a new set of changes from an old topic branch or out-of-date local master branch. While it is easy to
-recover after doing this, it can be annoying, so don't skip step 3 above. You may also consider deleting the branch both in Github
+recover after doing this, it can be annoying, so don't skip the first step of "Routine workflow" above. You may also consider deleting the branch both in Github
 and locally using `git branch -d <branchname>` **after** the pull request has been merged. Fun fact: all of the changes contained in 
 the branch are still present in the git repository after deletion.
 
 ## Working on several different projects at once
 
-If you don't want to wait for one pull request to be accepted before starting on another project:
+If you don't want to wait for one pull request to be accepted before starting on another project, that won't cause extra work if
+they affect different areas of the same file or different files.
 
-1. Create a separate topic branch based on current master: repeat steps 3 and 4 above
-2. (To be continued)
+1. Create a separate topic branch based on current master: repeat first step of "Routine workflow" above
+2. Make and commit your changes and create a pull request as above
+3. If your changes and any other changes from other pull requests do not overlap, they will merge as usual
+4. If not, the conflicting changes should be manually merged into one or other of the pull request branches by merging from the
+relevant branch of the other pull request - best done on your local computer.
+
