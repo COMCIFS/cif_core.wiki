@@ -2,18 +2,19 @@
 
 The following is a convenient workflow. See [here](git-scm.com) for Git downloads and free book.
 
+## First-time setup
+
+1. [Signup](https://github.com/signup) to Github
+1. Fork the repository you want to work on to your own Github area (see "Fork" button at top right of the repository web page)
+
 ## Web-based workflow
 
 Github makes it possible to do everything through the browser, but it becomes a bit tedious for
 large changes. See below for a workflow involving your local computer.
 
-### First-time setup
-
-1. In Github, fork the repository you want to work on to your own area (see "Fork" button at top right)
-
 ### Routine workflow
 
-The following instructions assume you have the "<> Code" tab open in your own fork of the repository.
+The following instructions assume you have the "<> Code" tab open in your own fork of the repository in Github.
 
 2. Bring your local "main" branch (may be called "master" or "main") up-to-date: make sure the "master" or "main" branch is selected
 in the grey button above the code listing, then click "Fetch upstream"
@@ -24,16 +25,17 @@ the name of the new branch.
 the top of the "Code" page of your Github fork suggesting this when you navigate back to the "<> Code" tab and select your custom branch. Explain what your changes do in the pull request comment box that is provided
 7. After this pull request is created, somebody will look at it,
 comment on it, and either merge it or wait for further
-comments/changes from you. Repeat step 5 (making sure your custom branch is selected). The pull request 
-will be automatically updated and all
-commenters notified every time you save something in step 5. 
-Each time a pull request is created/updated, any automatic checks are run on the pull request
-to check syntax and DDL dictionary conformance.
-8. The pull request is merged
+comments/changes from you. To update your work in response to comments, simply 
+repeat step 5 **making sure your custom branch is selected**. The pull request 
+will be automatically updated and all commenters notified every time you save something in step 5. 
+Also, each time a pull request is created/updated, automatic checks are run on the pull request
+to check syntax and DDL dictionary conformance (if they have been set up).
+8. The pull request is merged. As a matter of good practice, someone other than the submitter should
+merge the pull request, unless there are no other collaborators on the dictionary.
 
 ## Workflow using local computer
 
-Although a few extra steps are involved, the benefit is that your favourite editing tools and text
+Although a few extra steps are involved, the benefit of using your own computer is that your favourite editing tools and text
 tools are available, and you have more control over when you commit a chunk of changes.
 
 0. Install git tools on your own computer. See [here](git-scm.com) for downloads and free book.
@@ -52,11 +54,11 @@ the top of the "Code" page of your Github fork after you have done step 7 asking
 do this. Explain what your changes do in the pull request comment box that is provided
 9. After this pull request is created, somebody will look at it,
 comment on it, and either merge it or wait for further
-comments/changes from you. Repeat steps 4-9,
+comments/changes from you. Repeat steps 4-9 each time you respond to these comments,
 skipping 8 as the pull request will be automatically updated and all
 commenters notified every time you do step 7. Each time a pull request is created/updated, any automatic checks are run on the pull request
 to check syntax and DDL dictionary conformance.
-10. The pull request is merged
+10. The pull request is merged, preferably by someone other than the committer.
 
 ## Hygiene
 
