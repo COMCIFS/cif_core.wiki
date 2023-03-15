@@ -1,7 +1,8 @@
 # What's New: CIF Core 3.2.0
 
-The following changes are relative to 3.0.13, which was the last released version (June 2020). 
-The full list of changes is available [here.](https://github.com/COMCIFS/cif_core/compare/v3.0.13...master)
+The following changes are relative to 3.0.13, which was the last released version (June 2020). Only the most
+significant changes are detailed below; the full list of changes is available 
+[here.](https://github.com/COMCIFS/cif_core/compare/v3.0.13...master)
 
 ## New capabilities
 
