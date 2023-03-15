@@ -1,15 +1,39 @@
 # What's New: CIF Core 3.2.0
 
-The following changes are relative to 3.0.13, which was the last released version. Note that the canonical form of all
-data names contains a period `.` separating the category name from the rest of the data name. The earlier style of
-data name (all underscore separators) is still accepted. Authors of CIF reading software should accept both styles.
+The following changes are relative to 3.0.13, which was the last released version (June 2020). 
+The full list of changes is available [here.](https://github.com/COMCIFS/cif_core/compare/v3.0.13...master)
 
 ## New capabilities
 
 ### Author lists
 
-Authors can now be identified by an opaque identifier, instead of relying on a unique first name, last name combination.
+Authors should now be identified by an opaque identifier, instead of relying on a unique first name, last name combination.
 See the `AUDIT_AUTHOR` and `PUBL_AUTHOR` categories. Authors of software that writes CIF files may add `_audit_author.id` and `_publ_author.id` to their output without risking breakage of legacy software.
+
+### Author roles
+
+The role that an author played in the experiment can now be specified using the list provided in `_audit_author_role.role`.
+The current list is:
+```
+        design              'conceived and/or designed the experiment'
+        synthesis           'synthesised the samples'
+        preparation
+;
+              prepared the samples for measurement, e.g. crystallised or 
+              recrystallised the sample
+;
+        characterisation     'performed non-crystallographic measurements on the samples'
+        measurement          'collected and/or reduced diffraction data'
+        analysis             'worked on the structural model'
+        software             'developed bespoke software for specialised data processing and/or analysis'
+;
+        submission           'prepared the final CIF file'
+```
+
+### Research support
+
+The `AUDIT_AUTHOR_SUPPORT` category has been added to allow description of the sources of support for the work reported
+in the data file. Sources of support include funding organisations and various awards.
 
 ### Elemental composition
 
@@ -26,7 +50,9 @@ to those `Set` categories.
 
 The `DIFFRN` category and related categories have now been equipped with a key
 data name (`_diffrn.id`) allowing experiments undertaken in varying environmental conditions to be
-expressed as a single, multi-block data set.
+expressed as a single, multi-block data set. Similarly, where data is measured from multiple
+crystals each crystal can be described separately using data names from the `EXPTL_CRYSTAL` category spread over
+multiple blocks.
 
 Future releases will expand this multi-block capability to further categories.
 
@@ -46,12 +72,16 @@ and `_diffrn.ambient_pressure`. See _insert link to example_ for an example.
 
 ## New data names
 
+* `_diffrn_source.beamline` and `_diffrn_source.facility`
+* `_diffrn.crystal_id`. An identifier for the crystal used to collect the diffraction data.
 * `_audit_author.id` and `_publ_author.id` (see above).
+* `_audit_author_role.role` and `_audit_author_role.special_details` (see above)
 * `_diffrn_refln.intensity_{bg_1, bg_2, net, peak, total}` have been added to allow quantities that are not directly measured
 counts to be recorded. The `_diffrn_refln.counts_*` data names should only be used when the quantity recorded has a standard
 uncertainty determined by counting statistics.
 * `_exptl_absorpt.special_details` for describing absorption corrections where other data names are not sufficient.
 * data names for more detailed description of elemental compositions: see above.
+* data names for detailing sources of support for the research: see above.
 * `_citation.URL` and `_journal_paper.URL`
 * `_journal.paper_number` and `_journal.paper_pages`
 * `_model_site.adp_eigenvectors` and `_model_site.adp_eigenvalues`.
