@@ -1,10 +1,15 @@
 # What's New: CIF Core 3.2.0
 
-The following changes are relative to 3.1.0, which was never formally released. Note that the canonical form of all
+The following changes are relative to 3.0.13, which was the last released version. Note that the canonical form of all
 data names contains a period `.` separating the category name from the rest of the data name. The earlier style of
 data name (all underscore separators) is still accepted. Authors of CIF reading software should accept both styles.
 
 ## New capabilities
+
+### Author lists
+
+Authors can now be identified by an opaque identifier, instead of relying on a unique first name, last name combination.
+See the `AUDIT_AUTHOR` and `PUBL_AUTHOR` categories. Authors of software that writes CIF files may add `_audit_author.id` and `_publ_author.id` to their output without risking breakage of legacy software.
 
 ### Elemental composition
 
@@ -41,6 +46,7 @@ and `_diffrn.ambient_pressure`. See _insert link to example_ for an example.
 
 ## New data names
 
+* `_audit_author.id` and `_publ_author.id` (see above).
 * `_diffrn_refln.intensity_{bg_1, bg_2, net, peak, total}` have been added to allow quantities that are not directly measured
 counts to be recorded. The `_diffrn_refln.counts_*` data names should only be used when the quantity recorded has a standard
 uncertainty determined by counting statistics.
@@ -48,6 +54,7 @@ uncertainty determined by counting statistics.
 * data names for more detailed description of elemental compositions: see above.
 * `_citation.URL` and `_journal_paper.URL`
 * `_journal.paper_number` and `_journal.paper_pages`
+* `_model_site.adp_eigenvectors` and `_model_site.adp_eigenvalues`.
 
 ## Deprecated data names
 
@@ -64,6 +71,7 @@ your software reads them, it should be updated to also read the replacements.
 Normally, data names are never removed. The followed data names were introduced with the original DDLm dictionaries, but never used
 in data files, so it was decided that it would be safe to remove them.
 
+* `_model_site.adp_eigen_system`
 * `_citation_author.key`
 * `_citation_editor.id`
 
@@ -71,7 +79,7 @@ in data files, so it was decided that it would be safe to remove them.
 
 * Updated author-related definitions to explain how single-name authors are handled.
 * Fixed various references and URLs
-* Clarified that `_astom_site.disorder_assembly` and `-_group` also apply to compositional disorder.
+* Clarified that `_atom_site.disorder_assembly` and `-_group` also apply to compositional disorder.
 
 ## Fixes
 
