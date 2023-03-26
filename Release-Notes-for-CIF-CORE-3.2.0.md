@@ -42,9 +42,9 @@ There is support for recording the elemental compostition of the specimen throug
 `ATOM_ANALYTICAL_MASS_LOSS`, and `ATOM_ANALYTICAL_SOURCE`. 
 
 An analyte element and its mass percent can be given, along with the type of the measurement. In some cases, such as XRF, 
-results are given in terms of oxides. In this case, the relevent chemical species and species mass percent can be given. Furthermore, 
-any mass results, such as through high-temperature treatment, can also be recorded. Lastly, the instrumentation used to collect
-the elemental composition results can be described.
+results are given in terms of oxides. In this case, the relevent chemical species and species mass percent can be given, as 
+well as mapped to the relevant analyte element. Furthermore, any mass results, such as through high-temperature treatment, 
+can also be recorded. Lastly, the instrumentation used to collect the elemental composition results can be described.
 
 Examples of its use can be found [here](https://github.com/COMCIFS/cif_core/blob/9aa3e2f49c02bb1401452e0d61260044e82c80eb/cif_core.dic#L19732), 
 [here](https://github.com/COMCIFS/cif_core/blob/9aa3e2f49c02bb1401452e0d61260044e82c80eb/cif_core.dic#L19955), and 
