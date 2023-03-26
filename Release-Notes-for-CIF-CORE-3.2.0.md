@@ -38,7 +38,13 @@ in the data file. Sources of support include funding organisations and various a
 
 ### Elemental composition
 
-_To be written_
+There is support for recording the elemental compostition of the specimen through the addition of `ATOM_ANALYTICAL`, 
+`ATOM_ANALYTICAL_MASS_LOSS`, and `ATOM_ANALYTICAL_SOURCE`. 
+
+An analyte element and its mass percent can be given, along with the type of the measurement. In some cases, such as XRF, 
+results are given in terms of oxides. In this case, the relevent chemical species and species mass percent can be given. Furthermore, 
+any mass results, such as through high-temperature treatment, can also be recorded. Lastly, the instrumentation used to collect
+the elemental composition results can be described.
 
 ### Multi-block data sets
 
