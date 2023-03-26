@@ -46,6 +46,10 @@ results are given in terms of oxides. In this case, the relevent chemical specie
 any mass results, such as through high-temperature treatment, can also be recorded. Lastly, the instrumentation used to collect
 the elemental composition results can be described.
 
+Examples of its use can be found [here](https://github.com/COMCIFS/cif_core/blob/9aa3e2f49c02bb1401452e0d61260044e82c80eb/cif_core.dic#L19732), 
+[here](https://github.com/COMCIFS/cif_core/blob/9aa3e2f49c02bb1401452e0d61260044e82c80eb/cif_core.dic#L19955), and 
+[here](https://github.com/COMCIFS/cif_core/blob/9aa3e2f49c02bb1401452e0d61260044e82c80eb/cif_core.dic#L20151).
+
 ### Multi-block data sets
 
 As specified in [this document](http://comcifs.github.io/accepted/multi-block-principles),
