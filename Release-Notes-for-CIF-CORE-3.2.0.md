@@ -38,7 +38,7 @@ in the data file. Sources of support include funding organisations and various a
 
 ### Elemental composition
 
-There is support for recording the elemental compostition of the specimen through the addition of `ATOM_ANALYTICAL`, 
+There is support for recording the elemental composition of the specimen through the addition of `ATOM_ANALYTICAL`, 
 `ATOM_ANALYTICAL_MASS_LOSS`, and `ATOM_ANALYTICAL_SOURCE`. 
 
 An analyte element and its mass percent can be given, along with the type of the measurement. In some cases, such as XRF, 
@@ -109,7 +109,7 @@ your software reads them, it should be updated to also read the replacements.
 
 ## Removed data names
 
-Normally, data names are never removed. The followed data names were introduced with the original DDLm dictionaries, but never used
+Normally, data names are never removed. The following data names were introduced with the original DDLm dictionaries, but never used
 in data files, so it was decided that it would be safe to remove them.
 
 * `_model_site.adp_eigen_system`
