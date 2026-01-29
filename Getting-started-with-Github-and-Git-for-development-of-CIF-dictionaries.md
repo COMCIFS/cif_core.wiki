@@ -1,6 +1,6 @@
 # Getting started with Github and Git for development of CIF dictionaries
 
-The following is a convenient workflow. See [here](git-scm.com) for Git downloads and free book.
+The following is a convenient workflow. See [here](https://git-scm.com) for Git downloads and free book.
 
 ## First-time setup
 
