@@ -6,10 +6,17 @@ The following changes are relative to 3.2.0, which was the last released version
 
 ## Form factors
 
+## Reflections
+
+Reflection lists used to be indexed using `hkl`. This has been superceded by use of opaque identifiers (typically an
+integer numbering) to handle multiple observations of the same hkl, modulated structures, and other situations where `hkl` may
+repeat in a reflection list. The new data names are `_diffrn_refln.id` and `_refln.id`. If your software is not written
+for situations where `hkl` might repeat, it will continue to function correctly.
+
 ## Authors and auditing
 
 ## Multiblock
 
-All definitions related to spreading data across multiple data blocks have been moved to the [multiblock dictionary](https://github.com/COMCIFS/cif_multiblock).
+All definitions related to spreading data across multiple data blocks have been moved to the [multiblock dictionary](https://github.com/COMCIFS/cif_multiblock/multi_block_core.dic).
 
 ## Deprecated
