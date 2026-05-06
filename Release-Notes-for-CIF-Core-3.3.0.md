@@ -1,22 +1,36 @@
 # What's New: CIF Core 3.3.0
 
-The following changes are relative to 3.2.0, which was the last released version (May 2023). Only the most significant changes are detailed below; the full list of changes is available [here.](https://github.com/COMCIFS/cif_core/compare/v3.2.0...rc-3.3.0)
+The following changes are relative to 3.2.0, which was the last released version (May 2023). Only the most significant changes are detailed below; the full list of changes is available [here.](https://github.com/COMCIFS/cif_core/compare/3.2.0...rc-3.3.0)
 
 ## Electron Diffraction
 
 ## Form factors
 
+In addition to the previously-existing Cromer-Mann and Fox parameterisations of atomic form factors, the `ATOM_TYPE_SCAT` category now includes data names for recording exponential polynomial, Gaussian, and inverse Mott-Bethe descriptions of form factors over user-defined
+ranges of sinθ/λ.
+
+A separate category, `ATOM_SCAT_VERSUS_STOL`, has been added where scattering factors as a function of sinθ/λ can be tabulated.
+
 ## Reflections
 
-Reflection lists used to be indexed using `hkl`. This has been superceded by use of opaque identifiers (typically an
+Reflection lists used to be indexed using `hkl`. This has been superseded by use of opaque identifiers (typically an
 integer numbering) to handle multiple observations of the same hkl, modulated structures, and other situations where `hkl` may
-repeat in a reflection list. The new data names are `_diffrn_refln.id` and `_refln.id`. If your software is not written
-for situations where `hkl` might repeat, it will continue to function correctly.
+repeat in a reflection list. The new data names are `_diffrn_refln.id` and `_refln.id`. Software that assumes `hkl` does
+not repeat will continue to function correctly for types of data where this assumption holds.
+
+## Permanent identifiers
+
+A few data names have been added to capture permanent identifiers linked to external metadata systems. `_exptl.method_id_PaNET` identifies the relevant technique from the [PaNET ontology](https://expands-eu.github.io/ExPaNDS-experimental-techniques-ontology/). The `DIFFRN_COMPONENT_PID` category lists identifiers for instrumentation components such as detectors or entire lab diffractometers. So far DataCite DOIs and ePICs handles pointing to metadata matching the RDA RPAINST schema are supported. 
 
 ## Authors and auditing
+
+Both `AUDIT_AUTHOR` and `PUBL_AUTHOR` categories now separate name and address. `AUDIT_AUTHOR` also includes email, fax (remember those?) and telephone contact details.
+
+Dictionaries may also include a list of dictionary authors. If your name is missing from the newly-added author list and should be on it,
+please raise an issue.
 
 ## Multiblock
 
 All definitions related to spreading data across multiple data blocks have been moved to the [multiblock dictionary](https://github.com/COMCIFS/cif_multiblock/multi_block_core.dic).
 
-## Deprecated
+
