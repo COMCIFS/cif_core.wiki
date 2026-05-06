@@ -20,7 +20,7 @@ not repeat will continue to function correctly for types of data where this assu
 
 ## Permanent identifiers
 
-A few data names have been added to capture permanent identifiers linked to external metadata systems. `_exptl.method_id_PaNET` identifies the relevant technique from the [PaNET ontology](https://expands-eu.github.io/ExPaNDS-experimental-techniques-ontology/). The `DIFFRN_COMPONENT_PID` category lists identifiers for instrumentation components such as detectors or entire lab diffractometers. So far DataCite DOIs and ePICs handles pointing to metadata matching the RDA RPAINST schema are supported. 
+A few data names have been added to capture permanent identifiers linked to external metadata systems. `_exptl.method_id_PaNET` identifies the relevant technique from the [PaNET ontology](https://pan-ontologies.github.io/PaNET/). The `DIFFRN_COMPONENT_PID` category lists identifiers for instrumentation components such as detectors or entire lab diffractometers. So far DataCite DOIs and ePICs handles pointing to metadata matching the [RDA PIDINST](https://www.pidinst.org/) schema are supported. 
 
 ## Authors and auditing
 
