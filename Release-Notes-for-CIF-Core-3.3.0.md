@@ -4,12 +4,23 @@ The following changes are relative to 3.2.0, which was the last released version
 
 ## Electron Diffraction
 
+A collaboration with the [NanED group](https://naned.eu/) led to a number of new data names, and additions to existing definitions, that were incorporated into the core dictionary as they had general application outside ED. Among other things, the new definitions cover:
+   - Sample tracking
+   - Sample mosaicity
+   - Choice of diffraction theory
+   - Sample shape refinement
+
+Further documentation and examples of use are available [in the cif-ed repository](https://github.com/COMCIFS/cif-ed).
+
+## Radiation damage
+
+New data names for flux density, total dose, and total exposure time were defined as a step towards characterisation of radiation damage.
+
 ## Form factors
 
-In addition to the previously-existing Cromer-Mann and Fox parameterisations of atomic form factors, the `ATOM_TYPE_SCAT` category now includes data names for recording exponential polynomial, Gaussian, and inverse Mott-Bethe descriptions of form factors over user-defined
-ranges of sinθ/λ.
+In addition to the previously-existing Cromer-Mann and Fox parameterisations of atomic form factors, the `ATOM_TYPE_SCAT` category now includes data names for recording [exponential polynomial](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L25938), [Gaussian](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L26028), and [inverse Mott-Bethe](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L26202) descriptions of form factors over user-defined ranges of sinθ/λ.
 
-A separate category, `ATOM_SCAT_VERSUS_STOL`, has been added where scattering factors as a function of sinθ/λ can be tabulated.
+A separate category, [`ATOM_SCAT_VERSUS_STOL`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L21362), has been added where scattering factors as a function of sinθ/λ can be tabulated.
 
 ## Reflections
 
@@ -20,13 +31,13 @@ not repeat will continue to function correctly for types of data where this assu
 
 ## Permanent identifiers
 
-A few data names have been added to capture permanent identifiers linked to external metadata systems. `_exptl.method_id_PaNET` identifies the relevant technique from the [PaNET ontology](https://pan-ontologies.github.io/PaNET/). The `DIFFRN_COMPONENT_PID` category lists identifiers for instrumentation components such as detectors or entire lab diffractometers. So far DataCite DOIs and ePICs handles pointing to metadata matching the [RDA PIDINST](https://www.pidinst.org/) schema are supported. 
+A few data names have been added to capture permanent identifiers linked to external metadata systems. [`_exptl.method_id_PaNET`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L9024) identifies the relevant technique from the [PaNET ontology](https://pan-ontologies.github.io/PaNET/). The [`DIFFRN_COMPONENT_PID`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L2491) category lists identifiers for instrumentation components such as detectors or entire lab diffractometers. So far DataCite DOIs and ePICs handles pointing to metadata matching the [RDA PIDINST](https://www.pidinst.org/) schema are supported. 
 
 ## Authors and auditing
 
-Both `AUDIT_AUTHOR` and `PUBL_AUTHOR` categories now separate name and address. `AUDIT_AUTHOR` also includes email, fax (remember those?) and telephone contact details.
+Both [`AUDIT_AUTHOR`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L15715) and [`PUBL_AUTHOR`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L19383) categories now separate name and address. `AUDIT_AUTHOR` also includes email, fax (remember those?) and telephone contact details.
 
-Dictionaries may also include a list of dictionary authors. If your name is missing from the newly-added author list and should be on it,
+We now recommend that dictionaries include a list of dictionary authors. If your name is missing from the [newly-added author list](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L28959) and should be on it,
 please raise an issue.
 
 ## Multiblock
