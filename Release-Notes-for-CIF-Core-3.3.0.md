@@ -10,7 +10,7 @@ A collaboration with the [NanED group](https://naned.eu/) led to a number of new
    - Choice of diffraction theory
    - Sample shape refinement
 
-Further documentation and examples of use are available [in the cif-ed repository](https://github.com/COMCIFS/cif-ed).
+Further documentation and examples of use are available [in the cif_ed repository](https://github.com/COMCIFS/cif_ed).
 
 ## Radiation damage
 
