@@ -31,7 +31,7 @@ not repeat will continue to process CIF files correctly for types of data where 
 
 ## Permanent identifiers
 
-A few data names have been added to capture permanent identifiers linked to external metadata systems. [`_exptl.method_id_PaNET`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L9024) identifies the relevant technique from the [PaNET ontology](https://pan-ontologies.github.io/PaNET/). The [`DIFFRN_COMPONENT_PID`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L2491) category lists identifiers for instrumentation components such as detectors or entire lab diffractometers. So far DataCite DOIs and ePICs handles pointing to metadata matching the [RDA PIDINST](https://www.pidinst.org/) schema are supported.
+A few data names have been added to capture permanent identifiers linked to external metadata systems. [`_exptl.method_id_PaNET`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L9024) identifies the relevant technique from the [PaNET ontology](https://pan-ontologies.github.io/PaNET/). The [`DIFFRN_COMPONENT_PID`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L2491) category lists identifiers for instrumentation components such as detectors or entire lab diffractometers. Currently, DataCite DOIs and ePICs handles pointing to metadata matching the [RDA PIDINST](https://www.pidinst.org/) schema are supported.
 
 The work on adding support for persistent identifiers was achieved in collaboration with the European funded [OSCARS project](https://oscars-project.eu/), [work-package 2](https://oscars-project.eu/oscars-work-packages).
 
