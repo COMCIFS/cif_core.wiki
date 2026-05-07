@@ -14,7 +14,7 @@ Further documentation and examples of use are available [in the cif_ed repositor
 
 ## Radiation damage
 
-New data names for flux density, total dose, and total exposure time were defined as a step towards characterisation of radiation damage.
+New data names for [flux density](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L389), [total dose](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L571), and [total exposure time](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L613) were defined as a step towards characterisation of radiation damage.
 
 ## Form factors
 
@@ -44,4 +44,7 @@ please raise an issue.
 
 All definitions related to spreading data across multiple data blocks have been moved to the [multiblock dictionary](https://github.com/COMCIFS/cif_multiblock/multi_block_core.dic).
 
+## Corrections
+
+The [definition for _Z_](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L907) (number of formula units in the unit cell) has been adjusted to account for the [determination by the IUCr Commission for Crystallographic Nomenclature](https://doi.org/10.1107/S2053273325007053) that Z could be non-integral. This is an expansion of the range of possible values for _Z_ and does not invalidate existing data files.
 
