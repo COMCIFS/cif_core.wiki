@@ -24,9 +24,9 @@ A separate category, [`ATOM_SCAT_VERSUS_STOL`](https://github.com/COMCIFS/cif_co
 
 ## Reflections
 
-Reflection lists used to be indexed using `hkl`. This has been superseded by use of opaque identifiers [`_diffrn_refln.id`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L4414) and [`_refln.id`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L7137) (typically an
-integer numbering) to handle multiple observations of the same reflection, modulated structures, and other situations where `hkl` may
-repeat in a reflection list. Of course, software that assumes `hkl` does
+Reflection lists used to be indexed using `hkl`. However, there are important situations where `hkl` may not identify a unique reflection: for example, lists of unmerged reflections from imaging detectors and higher-dimensional modulated structures. Therefore, use of `hkl` as the unique
+key to a reflection list has been superseded by use of opaque identifiers [`_diffrn_refln.id`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L4414) and [`_refln.id`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L7137) (typically an
+integer numbering). Of course, software that assumes `hkl` does
 not repeat will continue to process CIF files correctly for types of data where this assumption holds, such as merged reflection lists from untwinned, non-modulated structures.
 
 ## Permanent identifiers
