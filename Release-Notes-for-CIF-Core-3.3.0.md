@@ -48,5 +48,5 @@ All definitions related to spreading data across multiple data blocks have been 
 
 ## Corrections
 
-The [definition for _Z_](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L907) (number of formula units in the unit cell) has been adjusted to account for the [determination by the IUCr Commission for Crystallographic Nomenclature](https://doi.org/10.1107/S2053273325007053) that Z could, in rare cases, be non-integral. This is an expansion of the range of possible values for _Z_ and does not invalidate existing data files.
+The [definition for _Z_](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L907) (number of formula units in the unit cell) has been adjusted to account for the [determination by the IUCr Commission for Crystallographic Nomenclature](https://doi.org/10.1107/S2053273325007053) that Z could, in rare cases, be non-integral. This is an expansion of the set of possible values for _Z_ and does not invalidate existing data files.
 
