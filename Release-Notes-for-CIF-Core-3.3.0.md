@@ -42,9 +42,17 @@ Both [`AUDIT_AUTHOR`](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080
 We now recommend that dictionaries include a list of dictionary authors. If your name is missing from the [newly-added author list](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L28959) and should be on it,
 please raise an issue.
 
-## Multiblock
+## Shifting definitions around
 
-All definitions related to spreading data across multiple data blocks have been moved to the [multiblock dictionary](https://github.com/COMCIFS/cif_multiblock/multi_block_core.dic).
+All definitions related to spreading data across multiple data blocks have been moved to the [multiblock dictionary](https://github.com/COMCIFS/cif_multiblock/multi_block_core.dic). At the same time, the auxiliary dictionaries containing tables of default enumerated values (see next item), the [attribute templates](https://github.com/COMCIFS/Attribute_Templates/blob/rc-2.0.0/templ_attr.cif), and [the DDLm dictionary itself](https://github.com/COMCIFS/DDLm/blob/rc-4.2.0/ddl.dic) have been moved to separate repositories.
+
+## Default values from tables
+
+The DDLm dictionary language introduced default values that depend upon the value of another data name, for example, the default value for the atomic number of an atom could be found from the atomic symbol. These lists of default values are contained within an [auxiliary dictionary
+file](https://github.com/COMCIFS/Enumeration_Templates/blob/rc-1.4.9/templ_enum.cif). DDLm and the core dictionary have been updated to allow more than one data name to be used when looking up the default value, so that 
+items like the
+neutron scattering length (which depends on both atomic number and atomic weight) could have default values assigned. This change resulted
+in the replacement of single-valued `_enumeration.def_index_id` in certain definitions being replaced by list-valued `_enumeration.def_index_ids`. Dictionary-aware software which utilises default enumerations should be updated accordingly.
 
 ## Corrections
 
