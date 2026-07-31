@@ -38,11 +38,11 @@ merge the pull request, unless there are no other collaborators on the dictionar
 Although a few extra steps are involved, the benefit of using your own computer is that your favourite editing tools and text
 tools are available, and you have more control over when you commit a chunk of changes.
 
-0. Install git tools on your own computer. See [here](git-scm.com) for downloads and free book.
+0. Install git tools on your own computer. See [here](https://git-scm.com) for downloads and free book.
 1. In Github, fork the repository you want to work on to your own area (see "Fork" button at top right)
 2. On your own computer, clone a copy from your repository (see the green "Code" button on the Github "<> code" tab for instructions)
 
-## Routine workflow
+### Routine workflow
 
 3. On your computer, change to your local "main" branch (may be called "master" or "main") and make it up-to-date: `git checkout master; git pull` 
 4. On your computer, create and checkout a new "topic" branch for the particular changes you want to make: `git switch -c <branchname>`
