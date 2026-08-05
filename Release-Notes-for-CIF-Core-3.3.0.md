@@ -54,6 +54,12 @@ items like the
 neutron scattering length (which depends on both atomic number and atomic weight) could have default values assigned. This change resulted
 in the replacement of single-valued `_enumeration.def_index_id` in certain definitions being replaced by list-valued `_enumeration.def_index_ids`. Dictionary-aware software which utilises default enumerations should be updated accordingly.
 
+## Missing data names from symCIF
+
+Most data names from the old symCIF dictionary were merged into core CIF in previous releases. However, three data names from symCIF
+were omitted and have been added in this release. They are used to state the reference setting of a space group (`_space_group.reference_setting`), and the (P,p) and (Q,q)
+augmented matrices (`_space_group.transform_Pp_abc`, `_space_group.transform_Qq_xyz`) to transform between that reference setting and the setting used in the CIF file.
+ 
 ## Corrections
 
 The [definition for _Z_](https://github.com/COMCIFS/cif_core/blob/5abd25b41cae2b080f013861a8fb3dadcc6b7219/cif_core.dic#L907) (number of formula units in the unit cell) has been adjusted to account for the [determination by the IUCr Commission for Crystallographic Nomenclature](https://doi.org/10.1107/S2053273325007053) that Z could, in rare cases, be non-integral. This is an expansion of the set of possible values for _Z_ and does not invalidate existing data files.
